@@ -1,18 +1,18 @@
 schema_version: 1
 
 context:
-  version: 2.0.3
+  version: "2.0.4"
 
 package:
   name: pykeepass_cache
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/pykeepass_cache/pykeepass-cache-${{ version }}.tar.gz
-  sha256: 7f36fea82f1d0023ebf95df50d5e741251f321e3dd5cc5fa4ed7a94d8e9f61e8
+  url: https://pypi.org/packages/source/p/pykeepass_cache/pykeepass_cache-${{ version }}.tar.gz
+  sha256: eb3937426da587b6b6968ea4dd009ee3c5edb99e40d0b8f6a719f5033118a609
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
